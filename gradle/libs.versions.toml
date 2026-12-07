@@ -9,7 +9,7 @@ activity-compose = "1.13.0"
 compose-bom = "2026.12.00"
 kotlin = "2.5.0"
 testRules = "1.7.0"
-kotlinter = "5.7.0"
+kotlinter = "5.7.1"
 detekt = "1.23.8"
 
 # App configurations, not dependencies
